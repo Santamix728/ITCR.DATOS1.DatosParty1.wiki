@@ -1,19 +1,16 @@
-Bienvenido a ITCR.Datos1.Proyecto1 wiki!
+Welcome to ITCR. Data1.Project1 wiki!
 
-Este es un proyecto de la carrera de **Ingeniería en Computadores** del curso de **Algoritmos y Estructuras de Datos 1**
+This is a project of the **Computer Engineering** career of the **Algorithms and Data Structures 1** course
 
-**Realizado por**:
+**Performed by**:
 * Garro Campos Carlos Akión
 * Granados Marín José Ignacio
 * Santamaría Ramírez Josué Gabriel
 
-Consiste en la realización de un juego de mesa, implementando estructuras cómo pilas, colas, listas enlazadas y algunas variaciones; además de la aplicación de patrones de diseño.
+It consists of the realization of a board game, implementing structures such as stacks, queues, linked lists and some variations; in addition to the application of design patterns.
 
-**Datos Party 1** es un juego para la familia, donde pueden participar de 2 a 4 jugadores, el punto es
-recorrer un tablero de juego recolectando la mayor cantidad de monedas posibles para comprar
-estrellas, gana el jugador que tenga la mayor cantidad de Estrellas compradas y mayor cantidad de
-monedas (dándole prioridad a las estrellas).
-
-
-
+**Data Party 1** is a family game, where 2 to 4 players can participate, the point is
+tour a game board collecting as many coins as possible to buy
+wins the player who has the most Stars purchased and the most
+currencies (prioritizing stars).
 
