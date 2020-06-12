@@ -3,3 +3,13 @@ This class is for creating the star on the board, it was decided that it was onl
 
 [Window class](https://github.com/Santamix728/ITCR.DATOS1.DatosParty1/blob/cfb375898e9a64b09b118a23a98251116172d895/DatosParty1/src/mainGame/Window.java#L1)
 This class is the game presentation,where the number of players are chosen and where the names are entered, with the method [checkNames](https://github.com/Santamix728/ITCR.DATOS1.DatosParty1/blob/cfb375898e9a64b09b118a23a98251116172d895/DatosParty1/src/mainGame/Window.java#L362) are validated that the fields are not empty and that the names are not the same.
+
+[MathQuiz minigame class](https://github.com/Santamix728/ITCR.DATOS1.DatosParty1/blob/cfb375898e9a64b09b118a23a98251116172d895/DatosParty1/src/games/MathQuiz/game/MathQuiz.java#L1) in this minigame the players ask math questions, with the method [quizMath](https://github.com/Santamix728/ITCR.DATOS1.DatosParty1/blob/cfb375898e9a64b09b118a23a98251116172d895/DatosParty1/src/games/MathQuiz/game/MathQuiz.java#L311) 3 random numbers are created which will then have trades giving a total which must be marked as the correct answer to earn a point and continue to the next question. Options are introduced random thanks to a switch case.
+
+[Number clicks minigame class](https://github.com/Santamix728/ITCR.DATOS1.DatosParty1/blob/cfb375898e9a64b09b118a23a98251116172d895/DatosParty1/src/games/NumberClicks/game/NumberClicks.java#L1) In this game players will compete to make the most click for a certain time. Clicks are obtained by the number of times the button is pressed.
+
+[RockPaperScissors minigame class](https://github.com/Santamix728/ITCR.DATOS1.DatosParty1/blob/cfb375898e9a64b09b118a23a98251116172d895/DatosParty1/src/games/RockPaperScissors/game/RockPaperScissors.java#L1) in this game the player plays against the computer, the computer has a random options that will then be compared to the option the player chose.
+
+[TicTacToe minigame class](https://github.com/Santamix728/ITCR.DATOS1.DatosParty1/blob/cfb375898e9a64b09b118a23a98251116172d895/DatosParty1/src/games/TicTacToe/game/TicTacToe.java#L1) this game consists of achieving a straight line of their chip, for this game a matrix was used where the possible victories are saved and compared to what each player chooses.
+
+[Differences minigame class](https://github.com/Santamix728/ITCR.DATOS1.DatosParty1/blob/cfb375898e9a64b09b118a23a98251116172d895/DatosParty1/src/games/Differences/game/Differences.java#L1) This game consists of finding 8 differences by marking them on the left side, simply checking that all the label is visible, which are visible every time it is pressed by the mouse in 30 seconds
