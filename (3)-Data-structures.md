@@ -25,4 +25,4 @@ The implementation of this data structure was creating a arrayList for the playe
 This data structure was used to stars, in this implementation the funtion of the array is give who has more stars cheking the maxIndex inside the array.Also to created a array of labels to save the option selected in the minigame TicTacToe.
 
 **Matrix**
-This implementation was used in the TicTacToe, the function is check the possibles victories. 
+This implementation was used in the TicTacToe, the function is check the possibles victories.[Line 12](https://github.com/Santamix728/ITCR.DATOS1.DatosParty1/blob/master/DatosParty1/src/games/TicTacToe/game/TicTacToe.java) 
