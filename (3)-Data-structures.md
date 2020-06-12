@@ -6,7 +6,7 @@ To the stack we add the events with the number of times that type of event will 
 A general list structure was created, where depending on the type of list needed SingleNode or DoubleNode is used.
 
 **LinkedList**
-In this case was used the general List structure with the SingleNode, this LinkedList was used in the phaseA and phaseB. Adding a Cell parameter to move on the LinkedLists. In thes phases the players just can move in one direction.The paseA has a 10 Nodes and the phaseB has 6 Nodes.
+In this case was used the general List structure with the SingleNode, this LinkedList was used in the phaseA and phaseB. Adding a Cell parameter to move on the LinkedLists. In this phases the players just can move in one direction.The paseA has a 10 Nodes and the phaseB has 6 Nodes.
 
 **DoubleLinkedList**
 In this case was used the general List structure but using DoubleNode, this DoubleLikedList was used in the phaseC, adding a Cell parameter to move in the list. In this phase the player can move in two direction, also the player have two inputs and two outputs depending on the direction was moving this for apply the concept of doubleLinkedList, this list has a 13 Nodes.
@@ -19,4 +19,10 @@ In this case was used the general List structure but using DoubleNode,this Doubl
 
 
 **ArrayList**
-The implementation of this data structure was creating a arrayList for the players, the arrayList 
+The implementation of this data structure was creating a arrayList for the players, the arrayList has a Player parameter(Player Class).Also use the arrayList but String and Integer parameter in the StackEvent to know which event is, and how many times this appears.
+
+**Array**
+This data structure was used to stars, in this implementation the funtion of the array is give who has more stars cheking the maxIndex inside the array.Also to created a array of labels to save the option selected in the minigame TicTacToe.
+
+**Matrix**
+This implementation was used in the TicTacToe, the function is check the possibles victories. 
