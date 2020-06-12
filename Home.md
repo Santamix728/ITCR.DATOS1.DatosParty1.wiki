@@ -4,7 +4,7 @@ This is a project of the **Computer Engineering** career of the **Algorithms and
 
 **Performed by**:
 * Garro Campos Carlos Akión
-* Granados Marín José Ignacio
+* Granados Marín Jose Ignacio
 * Santamaría Ramírez Josué Gabriel
 
 It consists of the realization of a board game, implementing structures such as stacks, queues, linked lists and some variations; in addition to the application of design patterns.
