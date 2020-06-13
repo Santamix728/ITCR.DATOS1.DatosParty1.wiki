@@ -1,5 +1,5 @@
 [Star class](https://github.com/Santamix728/ITCR.DATOS1.DatosParty1/blob/657d42a2e9869a09ac6c65f0af9c35fde005aa04/DatosParty1/src/mainGame/Star.java#L1)
-This class is for creating the star on the board, it was decided that it was only on the main so its cell random is only 38. This class implements a design patterns([Singleton](https://github.com/Santamix728/ITCR.DATOS1.DatosParty1/blob/657d42a2e9869a09ac6c65f0af9c35fde005aa04/DatosParty1/src/mainGame/Star.java#L18))
+This class is for creating the star on the board, it was decided that it was only on the main so its cell random is only 38. This class implements a design patterns([Singleton](https://github.com/Santamix728/ITCR.DATOS1.DatosParty1/blob/657d42a2e9869a09ac6c65f0af9c35fde005aa04/DatosParty1/src/mainGame/Star.java#L18)).
 
 [Window class](https://github.com/Santamix728/ITCR.DATOS1.DatosParty1/blob/cfb375898e9a64b09b118a23a98251116172d895/DatosParty1/src/mainGame/Window.java#L1)
 This class is the game presentation,where the number of players are chosen and where the names are entered, with the method [checkNames](https://github.com/Santamix728/ITCR.DATOS1.DatosParty1/blob/cfb375898e9a64b09b118a23a98251116172d895/DatosParty1/src/mainGame/Window.java#L362) are validated that the fields are not empty and that the names are not the same.
