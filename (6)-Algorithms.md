@@ -18,5 +18,5 @@ With the mothods [randomIndex1](https://github.com/Santamix728/ITCR.DATOS1.Datos
 
 **Teleportation** with the [teleportationEvent](https://github.com/Santamix728/ITCR.DATOS1.DatosParty1/blob/06047a1779e92e66e66cd1c43a232b77708519c9/DatosParty1/src/mainGame/Events.java#L413) another player's position is taken and the position of the player who triggered the event is changed to the position of the other player.It is analyzed in which phase the other player is.
 
-**Change position** using the [changePositionsEvent](https://github.com/Santamix728/ITCR.DATOS1.DatosParty1/blob/06047a1779e92e66e66cd1c43a232b77708519c9/DatosParty1/src/mainGame/Events.java#L473) Se analiza en que fase se encuentra el otro jugador y se procede a hacer un cambio de las posiciones de los jugadores
+**Change position** using the [changePositionsEvent](https://github.com/Santamix728/ITCR.DATOS1.DatosParty1/blob/06047a1779e92e66e66cd1c43a232b77708519c9/DatosParty1/src/mainGame/Events.java#L473) It analyses what phase the other player is in and proceeds to make a change of the positions of the players.
 
